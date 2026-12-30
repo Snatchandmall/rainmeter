@@ -1,0 +1,17 @@
+*.aps
+*.exe
+*.txt
+*.user
+.vs
+/ipch
+bin
+obj
+
+/BuildOut
+/Version.h
+
+/Build/Installer/Languages.nsh
+/Language/*.nsh
+x32*
+x64*
+/RainLexer/AGENTS.md
